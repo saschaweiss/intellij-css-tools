@@ -1,0 +1,23 @@
+<idea-plugin>
+    <id>de.hostpress.csstools</id>
+    <name>CSS Tools</name>
+    <vendor url="https://hostpress.de">HostPress</vendor>
+
+    <description><![CDATA[
+    Visual helpers for CSS, SCSS and LESS – bringing the visual tools you know from browser DevTools into the IDE.
+    <ul>
+      <li><b>Shadow Editor</b> – edit <code>box-shadow</code> and <code>text-shadow</code> visually</li>
+    </ul>
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.css</depends>
+    <depends optional="true" config-file="css-tools-sass.xml">org.jetbrains.plugins.sass</depends>
+    <depends optional="true" config-file="css-tools-less.xml">org.jetbrains.plugins.less</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <codeInsight.lineMarkerProvider
+                language="CSS"
+                implementationClass="de.hostpress.csstools.ui.ShadowLineMarkerProvider"/>
+    </extensions>
+</idea-plugin>

@@ -1,0 +1,7 @@
+<idea-plugin>
+    <extensions defaultExtensionNs="com.intellij">
+        <codeInsight.lineMarkerProvider
+                language="LESS"
+                implementationClass="de.hostpress.csstools.ui.ShadowLineMarkerProvider"/>
+    </extensions>
+</idea-plugin>
