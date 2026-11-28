@@ -12,8 +12,6 @@
 
     <depends>com.intellij.modules.platform</depends>
     <depends>com.intellij.css</depends>
-    <depends optional="true" config-file="css-tools-sass.xml">org.jetbrains.plugins.sass</depends>
-    <depends optional="true" config-file="css-tools-less.xml">org.jetbrains.plugins.less</depends>
 
     <extensions defaultExtensionNs="com.intellij">
         <codeInsight.lineMarkerProvider
