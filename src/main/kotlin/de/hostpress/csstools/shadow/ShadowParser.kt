@@ -119,6 +119,14 @@ object ShadowParser {
         }
     }
 
+    /** Parst eine einzelne Länge aus einem Eingabefeld ("4px", "-1.5em", "0", "var(--x)"). Sonst null. */
+    fun parseLength(text: String): ShadowLength? {
+        val t = text.trim()
+        if (t.isEmpty()) return null
+        val role = classify(t)
+        return if (role == Role.LENGTH || role == Role.UNKNOWN) toLength(t) else null
+    }
+
     private fun toLength(text: String): ShadowLength {
         val m = LENGTH.matchEntire(text) ?: return ShadowLength.Raw(text)
         val value = text.dropLast(m.groupValues[2].length).toDouble()
